@@ -1,0 +1,6 @@
+streamlit>=1.39,<2
+pymongo[srv]>=4.10,<5
+python-dotenv>=1.0,<2
+streamlit-autorefresh>=1.0.1,<2
+azure-communication-email>=1.0.0,<2
+azure-storage-blob>=12,<13
